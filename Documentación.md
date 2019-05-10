@@ -9,9 +9,9 @@ Versión de Java recomendada: 1.8
 
 # Instalación:
 ## ¿Cómo instalar el ambiente de desarrollo?
-Abres el proyecto en tu IDE, y procedes a generar un .jar
+### Abres el proyecto en tu IDE, y procedes a generar un .jar
 (ya se tiene generado, se encuentra en la carpeta /dist)
-¿Cómo ejecutar pruebas manualmente?
+### ¿Cómo ejecutar pruebas manualmente?
 Abres el .jar y este ejecuta el programa
 ## ¿Cómo implementar la solución en producción en un ambiente local o en la nube como Heroku?
 Se puede subir en el servidor local de la empresa, y de ahí lo pueden bajar, o se puede agregar en una nube y compartir el link de descarga.
